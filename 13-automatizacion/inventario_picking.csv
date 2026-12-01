@@ -1,0 +1,6 @@
+ubicacion,sku,producto,unidad,stock_actual,stock_minimo,stock_maximo
+P01-RA-N1,HOM-MULTI-1L,Limpiador multiusos 1 L,cajas,6,10,40
+P02-RB-N1,HOM-DET-5L,Detergente líquido 5 L,cajas,14,8,30
+P02-RB-N3,HOM-TOA-6,Toallas de papel,paquetes,5,12,48
+P03-RC-N2,HOM-FIBRA-3,Fibra esponja,blísters,30,10,60
+P01-RA-N2,HOM-MULTI-1L,Limpiador multiusos 1 L,cajas,,10,40
