@@ -1,0 +1,19 @@
+1d8e6d6  2026-11-30  docs: Documento Vivo final (secciones 0–14 y anexos)
+df24518  2026-11-30  README final: secciones 0–14, estructura y cómo correr el código
+b906fb6  2026-11-30  Merge rama integracion-final (revisión cruzada aprobada)
+d2a4820  2026-11-30  14: checklists de revisión y seguridad, guion y presentación de 10 min
+526b2b2  2026-11-30  anexos: datos y notebook del modelo de clasificación
+ebb05ec  2026-11-30  13: script de alerta de stock bajo con log y excepciones
+27c50de  2026-11-30  12: backlog MoSCoW, arquitectura 3 capas y demo mock con KPIs
+a3064bb  2026-11-30  11: modelo de ventas con split temporal (MAPE vs baseline)
+daf09e6  2026-11-30  10: política de IA, prompt maestro y reglas PII
+c8d04d9  2026-11-30  09: RFM, pipeline, carrito abandonado y plan comercial
+00cf343  2026-11-30  08: wireframes, fricciones, promesa de entrega y devoluciones
+d5fb643  2026-11-30  07: personas, eslogan, pilares y calendario
+998995b  2026-11-30  06: modelo estrella, tablero comercial e insights
+0ee7825  2026-11-30  05: trazabilidad de 5 eventos y FMEA
+21715ce  2026-11-30  04: analítica logística (OTIF, fill rate, costo, reclamos) y plan 30 días
+fd5ef1e  2026-11-30  03: CD en U, flujo del pedido, ABC y KPIs
+4a74e6d  2026-11-30  02: nearshoring, matriz costo-riesgo, TCO e INCOTERMS
+3d98905  2026-11-30  01: demanda y pronóstico (MA y SES sin fuga, nota de datos censurados)
+b5cf16e  2026-11-30  00: resumen ejecutivo y .gitignore
