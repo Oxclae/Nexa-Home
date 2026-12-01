@@ -1,0 +1,22 @@
+# Datos sensibles y credenciales (nunca al repo)
+.env
+*.key
+*credenciales*
+*contraseñas*
+config_secreto.*
+
+# Datos reales de clientes (solo se suben datos ficticios o anonimizados)
+data/real/
+*_clientes_reales.*
+
+# Salidas que se regeneran al correr el código
+log_automatizacion.txt
+ordenes_reabasto.csv
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Archivos del sistema y temporales de Office
+.DS_Store
+Thumbs.db
+~$*
