@@ -1,0 +1,41 @@
+﻿id_pedido,fecha_pedido,canal,hora_liberacion,distancia_km,cajas,requirio_reabasto,lluvia,salio_con_retraso
+PED-0001,2026-01-05,Tienda de conveniencia,13,12,25,0,1,1
+PED-0002,2026-01-12,Tienda de conveniencia,19,28,13,0,0,0
+PED-0003,2026-01-17,Tienda de conveniencia,9,22,50,0,0,1
+PED-0004,2026-01-23,Marketplace,9,8,5,0,0,0
+PED-0005,2026-01-25,Marketplace,15,12,2,0,1,0
+PED-0006,2026-01-27,Tienda de conveniencia,17,8,50,0,0,0
+PED-0007,2026-02-01,Marketplace,7,35,2,1,0,0
+PED-0008,2026-02-02,Marketplace,13,42,6,0,1,0
+PED-0009,2026-02-18,Marketplace,15,110,4,0,0,0
+PED-0010,2026-02-24,Marketplace,16,85,1,0,0,0
+PED-0011,2026-02-25,Tienda de conveniencia,19,63,59,1,0,1
+PED-0012,2026-03-23,Marketplace,12,70,6,1,1,0
+PED-0013,2026-04-13,Marketplace,10,15,1,1,0,0
+PED-0014,2026-04-17,Marketplace,16,63,2,1,0,1
+PED-0015,2026-04-27,Autoservicio,19,28,44,1,0,1
+PED-0016,2026-05-01,Tienda de conveniencia,8,63,31,0,0,0
+PED-0017,2026-05-08,Tienda de conveniencia,14,70,54,0,1,0
+PED-0018,2026-05-18,Marketplace,16,42,5,0,0,0
+PED-0019,2026-05-23,Autoservicio,17,15,50,0,0,0
+PED-0020,2026-06-09,Autoservicio,13,15,17,0,0,0
+PED-0021,2026-06-11,Tienda de conveniencia,13,35,42,1,0,0
+PED-0022,2026-06-13,Autoservicio,12,12,17,0,0,0
+PED-0023,2026-06-23,Marketplace,15,42,3,0,0,0
+PED-0024,2026-06-24,Tienda de conveniencia,16,22,16,0,0,0
+PED-0025,2026-06-27,Autoservicio,8,35,4,1,0,0
+PED-0026,2026-06-28,Autoservicio,7,85,33,1,0,1
+PED-0027,2026-07-24,Tienda de conveniencia,17,55,24,1,0,1
+PED-0028,2026-08-04,Marketplace,18,15,3,0,0,0
+PED-0029,2026-08-09,Tienda de conveniencia,16,35,41,0,0,0
+PED-0030,2026-08-12,Autoservicio,18,55,21,0,1,1
+PED-0031,2026-08-20,Marketplace,16,95,1,1,0,1
+PED-0032,2026-08-23,Autoservicio,11,22,6,1,0,0
+PED-0033,2026-08-28,Tienda de conveniencia,19,28,8,1,0,1
+PED-0034,2026-09-02,Tienda de conveniencia,17,8,30,0,0,0
+PED-0035,2026-09-05,Tienda de conveniencia,13,110,21,0,0,0
+PED-0036,2026-09-23,Marketplace,8,28,4,0,0,0
+PED-0037,2026-09-24,Marketplace,7,15,4,0,0,0
+PED-0038,2026-09-27,Autoservicio,16,8,16,1,0,1
+PED-0039,2026-10-01,Autoservicio,10,110,32,0,0,0
+PED-0040,2026-10-19,Autoservicio,8,28,30,0,0,0
