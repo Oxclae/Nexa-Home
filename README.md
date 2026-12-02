@@ -32,14 +32,29 @@ La idea que une todo: *prometer bien y cumplir lo que prometemos.*
 | III · TI e innovación | `13-automatizacion` | Automatización | −28.6 h y −$2,431 al mes |
 | III · TI e innovación | `14-integracion-seguridad` | Git, seguridad y presentación | Checklists, historial de commits, presentación 10 min |
 
-Cada carpeta tiene su `README.md` con lo que se entrega y sus archivos. `anexos/` guarda el modelo de clasificación de retrasos (notebook y datos ficticios) y las capturas del taller. `docs/` guarda el reporte final (Word) y el Documento Vivo (Excel).
+Cada carpeta numerada tiene su `README.md` con lo que se entrega y sus archivos. `anexos/` guarda el modelo de clasificación de retrasos (notebook y datos ficticios) y las capturas del taller. `docs/` guarda el reporte final (Word) y el Documento Vivo (Excel).
 
 ## Cómo correr el código
+- **Entorno local:** instalar Python 3.10 o superior y ejecutar `python -m pip install -r requirements.txt` desde la raíz. Para el notebook de retrasos, colocar el CSV en el directorio de trabajo (en Colab, subirlo manualmente).
 - **Notebooks:** abrir en Google Colab (Archivo → Subir cuaderno) y ejecutar todo. El de clasificación (`anexos/`) pide subir su CSV; el de ventas (`11-machine-learning/`) ya trae los datos.
 - **Automatización:** desde `13-automatizacion/`, correr `python alerta_stock_bajo.py` (lee el inventario de picking y genera las órdenes de reabasto y el log).
 
 ## Modelo y Límites
-Los modelos se probaron con pocos datos ficticios (10 pedidos en el de retrasos; 2 meses en el de ventas). Sirven como apoyo para decidir, no para decidir solos: no los usamos en temporadas pico (diciembre, Buen Fin) ni ante eventos que no conocen, y se reentrenan con datos nuevos.
+Los modelos se probaron con pocos datos ficticios (40 pedidos en el de retrasos (10 de prueba); 12 meses en el de ventas (2 de prueba)). Sirven como apoyo para decidir, no para decidir solos: no los usamos en temporadas pico (diciembre, Buen Fin) ni ante eventos que no conocen, y se reentrenan con datos nuevos.
 
 ## Uso de IA
-Usamos IA generativa para borradores de texto, código y guiones, con nuestro prompt maestro ("no inventar cifras"). Todas las cifras salen del Documento Vivo y una persona del equipo revisa todo antes de entregar. Nunca subimos datos personales, de pago, contraseñas ni información confidencial (ver Sección 10).
+Usamos IA generativa para borradores de texto, código y guiones, con nuestro prompt maestro ("no inventar cifras"). Todas las cifras salen del Documento Vivo y una persona del equipo revisa todo antes de entregar. No usamos datos personales de clientes, datos de pago, contraseñas ni información confidencial (ver Sección 10).
+
+
+## Seguridad y datos de prueba
+
+Los datos operativos y comerciales de Nexa-Home son ficticios o supuestos académicos. Los 40 pedidos del CSV de retrasos, las ventas y el inventario de picking son ejemplos de prueba; no corresponden a clientes ni operaciones reales. Los nombres de los integrantes se incluyen únicamente como créditos académicos.
+
+- El archivo `.gitignore` excluye credenciales, archivos `.env`, llaves privadas, datos reales y archivos temporales. No sustituye la revisión del historial antes de publicar.
+- Los pedidos se identifican mediante códigos como `PED-0001`, sin nombres de clientes ni datos bancarios.
+- El script valida entradas de inventario y registra excepciones para revisión manual. Las alertas de WhatsApp son simuladas en consola; no se envían mensajes reales.
+- La política de IA prohíbe compartir información confidencial y exige revisión humana de las salidas.
+- El MVP contempla control de acceso por roles y validación de entradas como requisitos de diseño, no como controles desplegados en producción.
+- Se recomienda mantener el repositorio privado, compartirlo con el docente, activar la verificación en dos pasos y revisar los cambios mediante pull requests. Estos controles de GitHub deben confirmarse al publicar.
+
+Consultar [checklist de seguridad](14-integracion-seguridad/CHECKLISTS.md).

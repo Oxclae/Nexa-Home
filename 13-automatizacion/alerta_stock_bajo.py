@@ -26,7 +26,11 @@ def revisar_inventario():
                 actual = int(fila["stock_actual"])
                 minimo = int(fila["stock_minimo"])
                 maximo = int(fila["stock_maximo"])
-            except (ValueError, KeyError):
+                if not 0 <= actual or not 0 <= minimo < maximo:
+                    raise ValueError("Stock o límites inválidos")
+                if any(not fila.get(k) for k in ("ubicacion", "sku", "producto", "unidad")):
+                    raise ValueError("Campos obligatorios vacíos")
+            except (ValueError, KeyError, TypeError):
                 excepciones += 1
                 logging.warning(f"EXCEPCIÓN en {fila.get('ubicacion')}: dato vacío o inválido -> se manda a revisión manual")
                 continue
@@ -39,9 +43,11 @@ def revisar_inventario():
                              f"(mínimo {minimo}) -> reabastecer {cantidad}")
             else:
                 logging.info(f"OK {fila['ubicacion']} {fila['sku']}: {actual} {fila['unidad']} (mínimo {minimo})")
-    if ordenes:
-        with open(ARCHIVO_ORDENES, "w", newline="", encoding="utf-8") as f:
-            w = csv.DictWriter(f, fieldnames=list(ordenes[0].keys())); w.writeheader(); w.writerows(ordenes)
+    with open(ARCHIVO_ORDENES, "w", newline="", encoding="utf-8") as f:
+        campos = ["fecha", "ubicacion", "sku", "producto", "reabastecer", "unidad", "origen"]
+        w = csv.DictWriter(f, fieldnames=campos)
+        w.writeheader()
+        w.writerows(ordenes)
     logging.info(f"Fin: {len(ordenes)} órdenes de reabasto generadas, {excepciones} excepción(es) para revisión manual")
     for o in ordenes:
         print(f"[WhatsApp al montacarguista] Reabastecer {o['reabastecer']} {o['unidad']} de {o['producto']} "

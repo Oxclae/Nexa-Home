@@ -20,3 +20,12 @@ __pycache__/
 .DS_Store
 Thumbs.db
 ~$*
+
+# Protección adicional
+.env.*
+!.env.example
+*.pem
+*.p12
+*.pfx
+.venv/
+venv/
